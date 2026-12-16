@@ -2,6 +2,8 @@
 
 Training artificial intelligence to discover new forms of government incompetence since 2026.
 
+For Revision 6.19 see [Fictional dispatch councils](COUNCIL.md). This private source-only study reuses v2 training, independent evaluation and the original .NET bridge.
+
 For Revision 6.18 use [Dispatch research v2](DISPATCH.md) after the setup and discovery below. It runs from source alongside the unchanged adapter. The v1 instructions and records remain valid.
 
 This private checkout SDK runs a fictional trace on a CPU. Python selects legal actions. World.GOV.Tooling owns every transition and checks replay. There is no learner, reward, credit issuer or publication integration in version 1.0.0.
