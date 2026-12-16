@@ -2,6 +2,8 @@
 
 Training artificial intelligence to discover new forms of government incompetence since 2026.
 
+For Revision 6.20 see [Research pack review](RESEARCH.md). The optional data-only projection is for local review only.
+
 For Revision 6.19 see [Fictional dispatch councils](COUNCIL.md). This private source-only study reuses v2 training, independent evaluation and the original .NET bridge.
 
 For Revision 6.18 use [Dispatch research v2](DISPATCH.md) after the setup and discovery below. It runs from source alongside the unchanged adapter. The v1 instructions and records remain valid.
