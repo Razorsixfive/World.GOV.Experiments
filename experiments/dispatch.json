@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "id": "dispatch-window",
+  "agency": "DOJ",
+  "train": 4202,
+  "heldOut": [4211, 4212, 4213],
+  "random": 618,
+  "steps": 5,
+  "seconds": 180,
+  "audit": "efd8811c8b2a41d790e5a174336cfd406cd6414f997d4554d5e39ba567d0484b",
+  "official": {"Resolved": 1, "Solved": 0, "Processed": 0, "Extensions": 0},
+  "revised": {"Resolved": 0, "Solved": 5, "Processed": 1, "Extensions": -1}
+}

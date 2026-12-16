@@ -1,0 +1,9 @@
+[project]
+name = "worldgov-lab"
+version = "1.0.0"
+description = "Private CPU adapter for World.GOV simulation v1"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+packages = ["worldgov_lab"]

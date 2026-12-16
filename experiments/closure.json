@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "closure-4202",
+  "algorithm": "ordered-trace-v1",
+  "hyperparameters": {"scenario": "administrative-closure", "dispatchIndex": 0},
+  "evaluation": "exact-engine-replay",
+  "seed": 4202,
+  "steps": 64,
+  "seconds": 90
+}
