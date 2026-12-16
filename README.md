@@ -59,3 +59,9 @@ with Environment(Selection(build, Path(root), "reference")) as env:
 ~~~
 
 One serial caller per environment. Treat returned dictionaries as read-only. Cancel a blocked call from a supervising thread with env.cancel(). Discard a failed session. See [protocol and storage](PROTOCOL.md) and [verification and recovery](CONTRIBUTING.md).
+
+## Revision 6.21 interoperability
+
+The engine can pair the council candidate with a separately locked editorial preview. The experiment still describes its original reference environment. A portal lock cannot relabel a training run. Use the engine guide under docs/development.md, section Ecosystem rehearsal. A reviewed local copy of the compact JSON is sufficient for display. Never copy .local or the learner into a web tree.
+
+For changes repeat discovery, regenerate and replay against the registered installation, then check the projection using [the review guide](RESEARCH.md). Test the additional ministry independently. Reject an incompatible capability, identity or build even if reported scores match. Follow the retention policy and keep original evidence private. No publication or awards are enabled.
