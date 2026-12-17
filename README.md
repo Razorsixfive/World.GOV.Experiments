@@ -65,3 +65,9 @@ One serial caller per environment. Treat returned dictionaries as read-only. Can
 The engine can pair the council candidate with a separately locked editorial preview. The experiment still describes its original reference environment. A portal lock cannot relabel a training run. Use the engine guide under docs/development.md, section Ecosystem rehearsal. A reviewed local copy of the compact JSON is sufficient for display. Never copy .local or the learner into a web tree.
 
 For changes repeat discovery, regenerate and replay against the registered installation, then check the projection using [the review guide](RESEARCH.md). Test the additional ministry independently. Reject an incompatible capability, identity or build even if reported scores match. Follow the retention policy and keep original evidence private. No publication or awards are enabled.
+
+## Revision 6.22 review
+
+The optional dispatch study compares reinforcement learning with baseline policies. The council study adds voting and a second registration. Use [the review guide](RESEARCH.md) to check held-out seeds, negative results, provenance and replay. The original engine installation remains part of each study's identity.
+
+For display, select research/council-1.0.0.json explicitly using the engine’s docs/development.md ecosystem rehearsal. Open Laboratory, choose a registration and seed, compare reported and solved cases, then open a policy to step through the recorded decisions. The static viewer cannot train a model, award credits or approve a publication. Withdraw by regenerating a fresh export without the pack.
