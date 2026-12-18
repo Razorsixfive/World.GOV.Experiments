@@ -2,6 +2,12 @@
 
 World.GOV.Experiments owns [council-1.0.0](research/council-1.0.0.json). This is an independently versioned, fictional, local review copy. No release or production review has been granted. The preview includes failed votes. The engine can read it without this checkout or Python.
 
+## Revision 6.24 disposition
+
+Withhold public admission pending independent replay, methods, attribution, rights and disclosure review. The proposed public input is only research/council-1.0.0.json at 028086d0986f8a152375e8a0e315ec92b7da1b2e. The 6.24 local run verified and replayed each retained registration on the original engine, then reproduced the compact file byte for byte. Six deadlocks and zero solved cases remain. The separate current-engine SDK checks have no effect on the original results. Keep both environments and their lock identities distinct.
+
+See the engine's Revision 6.24 activation guide and RESEARCH instructions below. The compatibility workflow uses the immutable 6.23 engine. Advance it only after review of a new engine commit. Never import evidence from a workflow branch, run the SDK in engine integration or publish the underlying records.
+
 ## Evidence custody
 
 Use the approved Windows receipt 3d4f78c27c11651b9e265f712803270361319c88d9a43cff0389406c0d5decec with the original aee7bce installation. Retain the original bytes separately. Read SECURITY.md, [COUNCIL.md](COUNCIL.md) and [DISPATCH.md](DISPATCH.md). Check the plan and audit hashes and the independent registration identities in the engine's Revision 6.19 report. Run verify and replay serially for both council and expanded records pinned in [project_research.py](project_research.py). A new build, host, experiment or ministry needs separate discovery, fitting, review and pins. Never refresh a pin to recover from a failed check.

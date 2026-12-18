@@ -1,5 +1,9 @@
 # World.GOV Laboratory
 
+## Revision 6.24
+
+The [research decision](RESEARCH.md) remains on hold. The original council projection and executable evidence are unchanged. Only the compact file is eligible for separate review. Keep local verification distinct from hosted checks, release authorization and delivery.
+
 ## Ecosystem integration · Revision 6.23
 
 [World.GOV](https://github.com/Razorsixfive/World.GOV) owns the .NET runtime, CLI, schemas, MCP, validation and static portal. [World.GOV.Content](https://github.com/Razorsixfive/World.GOV.Content) owns editorial releases and inline historical translations. [World.GOV.Experiments](https://github.com/Razorsixfive/World.GOV.Experiments) owns optional Python studies and compact research candidates. Each versions independently. The engine includes a standalone catalog and requires neither sibling.
