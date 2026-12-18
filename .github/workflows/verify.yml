@@ -17,7 +17,7 @@ jobs:
           persist-credentials: false
           path: engine
           repository: Razorsixfive/World.GOV
-          ref: f45c9956cb35e5932258e64b6100800d091a6cd3
+          ref: 580a9af603e27126b0be1404643a2b6e8e70ac50
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -45,7 +45,7 @@ jobs:
           persist-credentials: false
           path: engine
           repository: Razorsixfive/World.GOV
-          ref: f45c9956cb35e5932258e64b6100800d091a6cd3
+          ref: 580a9af603e27126b0be1404643a2b6e8e70ac50
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -59,7 +59,7 @@ jobs:
         working-directory: lab
         run: |
           export LAB_ROOT="$(realpath ../engine)"
-          python3 -B build.py "$LAB_ROOT" f45c9956cb35e5932258e64b6100800d091a6cd3 > "$RUNNER_TEMP/build.log"
+          python3 -B build.py "$LAB_ROOT" 580a9af603e27126b0be1404643a2b6e8e70ac50 > "$RUNNER_TEMP/build.log"
           LAB_BUILD="$(awk 'END {print $NF}' "$RUNNER_TEMP/build.log")"
           export LAB_BUILD
           python3 -B -m unittest discover -s tests -v

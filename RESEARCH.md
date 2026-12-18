@@ -6,7 +6,7 @@ World.GOV.Experiments owns [council-1.0.0](research/council-1.0.0.json). This is
 
 Withhold public admission pending independent replay, methods, attribution, rights and disclosure review. The proposed public input is only research/council-1.0.0.json at 028086d0986f8a152375e8a0e315ec92b7da1b2e. The 6.24 local run verified and replayed each retained registration on the original engine, then reproduced the compact file byte for byte. Six deadlocks and zero solved cases remain. The separate current-engine SDK checks have no effect on the original results. Keep both environments and their lock identities distinct.
 
-See the engine's Revision 6.24 activation guide and RESEARCH instructions below. The compatibility workflow uses the immutable 6.23 engine. Advance it only after review of a new engine commit. Never import evidence from a workflow branch, run the SDK in engine integration or publish the underlying records.
+See the engine's Revision 6.24 activation guide and RESEARCH instructions below. Both compatibility checkouts and the SDK build argument use World.GOV 580a9af603e27126b0be1404643a2b6e8e70ac50 (6.24). Keep the original study engine and replay identities unchanged. Never import evidence from a workflow branch, run the SDK in engine integration or publish the underlying records.
 
 ## Evidence custody
 
