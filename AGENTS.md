@@ -1,1 +1,3 @@
 Use a reviewed offline engine and a private disposable workspace. Read README.md and SECURITY.md before running. Keep Python optional, no training or reward design in v1. Test both direct replay and malformed inputs. Never refresh pins on mismatch, read canonical state, execute submission commands or publish artifacts. Commits, remotes and hosting require separate authorization.
+
+Website labels and accessibility text belong only in World.GOV/locales, one file per language. Do not duplicate UI catalogs here. Validate the independently versioned data using a pinned trusted engine. Review changes to CI separately. No validation outcome grants selection or publication authority.

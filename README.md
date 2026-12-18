@@ -1,5 +1,13 @@
 # World.GOV Laboratory
 
+## Ecosystem integration · Revision 6.23
+
+[World.GOV](https://github.com/Razorsixfive/World.GOV) owns the .NET runtime, CLI, schemas, MCP, validation and static portal. [World.GOV.Content](https://github.com/Razorsixfive/World.GOV.Content) owns editorial releases and inline historical translations. [World.GOV.Experiments](https://github.com/Razorsixfive/World.GOV.Experiments) owns optional Python studies and compact research candidates. Each versions independently. The engine includes a standalone catalog and requires neither sibling.
+
+Use the setup below with a separate trusted engine, then follow [test and recovery](CONTRIBUTING.md) and [research review](RESEARCH.md). The read-only workflow checks the bounded research-v1 projection with a pinned engine. SDK tests run only on main pushes. Keep private records out of Git and Actions. A new executable identity requires fresh discovery. Restore the original installation for exact replay. Record failed trials as well as successes.
+
+For interface text use only [World.GOV/locales](https://github.com/Razorsixfive/World.GOV/tree/main/locales) and its English keys. Submit proposals privately to the appropriate reviewer under the [contribution guide](CONTRIBUTING.md). Hosting enables neither public intake nor publication. The engine owner must review repository, commit, version, SHA-256, compatibility and rights, then authorize selection and delivery separately. See [release and withdrawal](https://github.com/Razorsixfive/World.GOV/blob/main/docs/ecosystem-release.md). Withdraw this slot alone, rebuild a fresh candidate and verify the prior bundle before any authorized restore. Preserve the other slot and government state.
+
 Training artificial intelligence to discover new forms of government incompetence since 2026.
 
 For Revision 6.20 see [Research pack review](RESEARCH.md). The optional data-only projection is for local review only.
