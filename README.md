@@ -1,26 +1,16 @@
 # World.GOV Laboratory
 
-## Revision 6.24
+**Training artificial intelligence to discover new forms of government incompetence since 2026.**
 
-The [research decision](RESEARCH.md) remains on hold. The original council projection and executable evidence are unchanged. Only the compact file is eligible for separate review. Keep local verification distinct from hosted checks, release authorization and delivery.
+Can a ministry close a case without solving it? In this fictional administration the answer depends on which counter you read. Python chooses legal actions. The [.NET engine](https://github.com/Razorsixfive/World.GOV) applies them, records the consequences and reconstructs the run. An independent audit compares the reported outcome with service delivered.
 
-## Ecosystem integration · Revision 6.23
+| Study | Question | Reproduce it |
+| --- | --- | --- |
+| Administrative closure | What changes across a fixed sequence of twelve operations? | [Reference trace](experiments/closure.json) and the example below |
+| Dispatch | How does a learned policy compare with baseline choices? | [Training and held-out evaluation](DISPATCH.md) |
+| Councils | What happens when policies have to vote, and when another ministry joins? | [Two registrations and replay](COUNCIL.md) |
 
-[World.GOV](https://github.com/Razorsixfive/World.GOV) owns the .NET runtime, CLI, schemas, MCP, validation and static portal. [World.GOV.Content](https://github.com/Razorsixfive/World.GOV.Content) owns editorial releases and inline historical translations. [World.GOV.Experiments](https://github.com/Razorsixfive/World.GOV.Experiments) owns optional Python studies and compact research candidates. Each versions independently. The engine includes a standalone catalog and requires neither sibling.
-
-Use the setup below with a separate trusted engine, then follow [test and recovery](CONTRIBUTING.md) and [research review](RESEARCH.md). The read-only workflow checks the bounded research-v1 projection with a pinned engine. SDK tests run only on main pushes. Keep private records out of Git and Actions. A new executable identity requires fresh discovery. Restore the original installation for exact replay. Record failed trials as well as successes.
-
-For interface text use only [World.GOV/locales](https://github.com/Razorsixfive/World.GOV/tree/main/locales) and its English keys. Submit proposals privately to the appropriate reviewer under the [contribution guide](CONTRIBUTING.md). Hosting enables neither public intake nor publication. The engine owner must review repository, commit, version, SHA-256, compatibility and rights, then authorize selection and delivery separately. See [release and withdrawal](https://github.com/Razorsixfive/World.GOV/blob/main/docs/ecosystem-release.md). Withdraw this slot alone, rebuild a fresh candidate and verify the prior bundle before any authorized restore. Preserve the other slot and government state.
-
-Training artificial intelligence to discover new forms of government incompetence since 2026.
-
-For Revision 6.20 see [Research pack review](RESEARCH.md). The optional data-only projection is for local review only.
-
-For Revision 6.19 see [Fictional dispatch councils](COUNCIL.md). This private source-only study reuses v2 training, independent evaluation and the original .NET bridge.
-
-For Revision 6.18 use [Dispatch research v2](DISPATCH.md) after the setup and discovery below. It runs from source alongside the unchanged adapter. The v1 instructions and records remain valid.
-
-This private checkout SDK runs a fictional trace on a CPU. Python selects legal actions. World.GOV.Tooling owns every transition and checks replay. There is no learner, reward, credit issuer or publication integration in version 1.0.0.
+The [council candidate](RESEARCH.md) retains all 60 held-out trials. Six deadlocked. None solved a case. Reported resolutions are a separate measure. The horizon is short, the seeds vary the calendar and the training process had access to the environment tree. These observations describe a particular simulation and cannot establish how real institutions behave.
 
 ## Local setup
 
@@ -72,14 +62,12 @@ with Environment(Selection(build, Path(root), "reference")) as env:
 
 One serial caller per environment. Treat returned dictionaries as read-only. Cancel a blocked call from a supervising thread with env.cancel(). Discard a failed session. See [protocol and storage](PROTOCOL.md) and [verification and recovery](CONTRIBUTING.md).
 
-## Revision 6.21 interoperability
+## Changing an experiment
 
-The engine can pair the council candidate with a separately locked editorial preview. The experiment still describes its original reference environment. A portal lock cannot relabel a training run. Use the engine guide under docs/development.md, section Ecosystem rehearsal. A reviewed local copy of the compact JSON is sufficient for display. Never copy .local or the learner into a web tree.
+Start from an existing definition. Specify the legal action set, horizon, seed split, baseline and audit criteria before comparing outcomes. Register a changed environment separately. Add direct replay and malformed-input tests using the [verification guide](CONTRIBUTING.md). Preserve failures and record the precise build, inputs and limitations. A new discovery cannot repair a mismatched historical run.
 
-For changes repeat discovery, regenerate and replay against the registered installation, then check the projection using [the review guide](RESEARCH.md). Test the additional ministry independently. Reject an incompatible capability, identity or build even if reported scores match. Follow the retention policy and keep original evidence private. No publication or awards are enabled.
+## From a private trial to the Laboratory
 
-## Revision 6.22 review
+The [public viewer](https://razorsixfive.github.io/World.GOV/laboratory) reads a separately selected static projection. For local playback, follow the [ecosystem rehearsal](https://github.com/Razorsixfive/World.GOV/blob/main/docs/development.md#ecosystem-rehearsal) with [council-1.0.0.json](research/council-1.0.0.json). Select a registration and seed, compare reported and solved cases, then step through a policy. Pairing with [editorial history](https://github.com/Razorsixfive/World.GOV.Content) leaves the study identity unchanged.
 
-The optional dispatch study compares reinforcement learning with baseline policies. The council study adds voting and a second registration. Use [the review guide](RESEARCH.md) to check held-out seeds, negative results, provenance and replay. The original engine installation remains part of each study's identity.
-
-For display, select research/council-1.0.0.json explicitly using the engine’s docs/development.md ecosystem rehearsal. Open Laboratory, choose a registration and seed, compare reported and solved cases, then open a policy to step through the recorded decisions. The static viewer cannot train a model, award credits or approve a publication. Withdraw by regenerating a fresh export without the pack.
+Keep private runs, learners and training data out of the web tree. Public inclusion requires independent replay, methods, rights and disclosure review followed by [signed admission and deployment approval](https://github.com/Razorsixfive/World.GOV/blob/main/docs/ecosystem-release.md). Withdraw a study by rebuilding without its selection.
