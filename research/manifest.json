@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "council",
+      "version": "1.0.0",
+      "contract": "research-v1",
+      "bytes": 62724,
+      "sha256": "1472d267cec92b29002edb3144d5499daa95f0253c06a82fb80803171ad3e785",
+      "evidenceSha256": "dbc29e8ad98da3208d9f5c029dab5ecbad7eaa98cc4a3d52103c63e9abafae8e",
+      "rightsCleared": true,
+      "publicDisclosure": true,
+      "methodsReviewed": true,
+      "replayVerified": true
+    }
+  ]
+}

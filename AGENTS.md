@@ -1,3 +1,5 @@
 Use a reviewed offline engine and a private disposable workspace. Read README.md and SECURITY.md before running. Follow CONTRIBUTING.md for tests and RESEARCH.md for replay custody and disclosure review. Keep Python optional, no training or reward design in v1. Test both direct replay and malformed inputs. Never refresh pins on mismatch, read canonical state, execute submission commands or publish artifacts. Commits, remotes and hosting require separate authorization.
 
 Website labels and accessibility text belong only in World.GOV/locales, one file per language. Do not duplicate UI catalogs here. Validate the independently versioned data using a pinned trusted engine. Review changes to CI separately. No validation outcome grants selection or publication authority.
+
+For Revision 6.27 and later, only research/manifest.json lists public projections. Keep RESEARCH.md unchanged as the council evidence. Follow CONTRIBUTING.md for compatibility, rights and disclosure. Maintainer inclusion on main authorizes automated discovery. Do not execute research during publication or claim independent reproduction from a digest check.
