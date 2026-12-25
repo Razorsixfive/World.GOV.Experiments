@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratory Workbench · World.GOV</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><nav><strong>WORLD.GOV</strong><span>Laboratory / Local</span>
+<a target="_blank" rel="noopener noreferrer" href="https://razorsixfive.github.io/World.GOV/laboratory">Public Laboratory ↗</a></nav></header>
+<main><div class="top"><div><small>MINISTRY OF SCIENTIFIC INCOMPETENCE</small><h1>Research workbench</h1></div>
+<button id="history">Council archive · 60 trials</button></div>
+<p role="alert" id="error"></p>
+<details><summary id="connection">Connecting to local SDK…</summary><pre id="machine"></pre></details>
+<div class="columns"><section><small>01 &nbsp; / &nbsp; DESIGN</small><h2>Experiment</h2>
+<label>Study template<select id="template"></select></label>
+<div id="fields"></div>
+<details><summary>Exact plan · import &amp; export</summary>
+<label>Paired v1 or SDK definition<textarea rows="9" spellcheck="false" id="raw"></textarea></label>
+<button id="load">Import JSON</button> <button id="save">Export plan</button></details>
+<p id="work"></p><div class="buttons"><button id="validate">Validate</button><button class="primary" id="run" disabled>Start run</button><span id="valid" role="status">Draft</span></div></section>
+<div><section><small>02 &nbsp; / &nbsp; EXECUTION</small><h2>Local jobs</h2>
+<div id="counts" role="status"></div><div id="jobs"></div></section>
+<section id="viewer"><small>03 &nbsp; / &nbsp; EVIDENCE</small><h2>Results</h2>
+<p>Select a completed run to inspect its evidence. Jobs continue after you close this tab.</p>
+<p>Keep the server running. Reopen the private link from the terminal to reconnect.</p></section>
+</div></div>
+<footer>Private reference simulation · No deployment or government writes · Independent reproduction not assessed.</footer>
+</main></body></html>

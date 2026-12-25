@@ -1,1 +1,3 @@
 Private local research only. Review code, build tools, engine checkout, binary pins and input custody independently. No submitted programs, network services, shell hooks, model loading, canonical state paths or credentials. Quiescent operator-owned directories only. Keep technical issues private with a maintainer, separate from fictional reports. Withhold details pending a confirmed private channel.
+
+The optional [Workbench](WORKBENCH.md) may serve its private interface on IPv4 loopback in an isolated installation. Never proxy it, forward the port, share its terminal link or run it on a shared account. The browser has no release authority. Close the server after use.

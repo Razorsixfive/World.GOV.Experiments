@@ -1,6 +1,7 @@
 import os
 import shutil
 from contextlib import contextmanager
+from contextvars import ContextVar
 import struct
 import subprocess
 import threading
@@ -8,6 +9,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .pins import ROOT, BIN, decode, encode, installation, require
+
+# Per-caller observer. Keep supervision out of the protocol and recorded bytes.
+observer = ContextVar("laboratory_observer", default=None)
 
 
 @dataclass(frozen=True)
@@ -149,12 +153,17 @@ class Environment:
     def _call(self, *args):
         with self.guard:
             try:
+                report = observer.get()
+                if report:
+                    report(self, args[0], None)
                 data = encode([1, self.seq, *args])
                 require(len(data) <= 65536)
                 self.worker.stdin.write(struct.pack(">I", len(data)) + data)
                 self.worker.stdin.flush()
                 result = response(self.worker.stdout, self.seq)
                 self.seq += 1
+                if report:
+                    report(self, args[0], result)
                 return result
             except BaseException:
                 self.cancel()

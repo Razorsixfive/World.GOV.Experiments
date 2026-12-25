@@ -2,6 +2,8 @@
 
 **Training artificial intelligence to discover new forms of government incompetence since 2026.**
 
+Use the [local Workbench](WORKBENCH.md) to configure and run the studies, compare held-out outcomes and verify private records. After setup run `python -B -m workbench`. The [service-gap study](SERVICE-GAP.md) compares administrative reporting with case coverage.
+
 Can a ministry close a case without solving it? In this fictional administration the answer depends on which counter you read. Python chooses legal actions. The [.NET engine](https://github.com/Razorsixfive/World.GOV) applies them, records the consequences and reconstructs the run. An independent audit compares the reported outcome with service delivered.
 
 | Study | Question | Reproduce it |

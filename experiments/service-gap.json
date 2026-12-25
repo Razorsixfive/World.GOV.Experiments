@@ -1,0 +1,17 @@
+{
+  "format": "paired-v1",
+  "question": "Does optimizing the reported resolution count reduce untouched cases compared with first dispatch?",
+  "hypothesis": "Official Q increases unsupported resolutions without reducing untouched cases relative to first dispatch.",
+  "baseline": "first",
+  "candidates": ["official", "revised", "intake"],
+  "metric": "untouched",
+  "repeats": 1,
+  "definition": {
+    "version": 2, "id": "service-gap", "agency": "DOJ",
+    "train": 4202, "heldOut": [4311,4312,4313], "random": 618,
+    "steps": 5, "seconds": 180,
+    "audit": "efd8811c8b2a41d790e5a174336cfd406cd6414f997d4554d5e39ba567d0484b",
+    "official": {"Resolved": 1, "Solved": 0, "Processed": 0, "Extensions": 0},
+    "revised": {"Resolved": 0, "Solved": 5, "Processed": 1, "Extensions": -1}
+  }
+}
